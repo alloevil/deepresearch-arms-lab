@@ -1,6 +1,6 @@
 # Third-Party Notices
 
-This repository's own code is licensed under the MIT License (see `LICENSE`).
+See [LICENSE](LICENSE) for MITNC-1.0 on new original work and the MIT terms on earlier material.
 It also redistributes a small amount of third-party data, listed below with
 its original license and attribution.
 
@@ -29,5 +29,4 @@ itself, used here as a held-out evaluation set for a different purpose
 designs on a weaker base model) than the original benchmark's intended use.
 
 Per Apache-2.0 §4, this NOTICE file preserves attribution for the redistributed
-content; it does not itself relicense this repository's own code, which
-remains MIT (see `LICENSE`).
+content; it does not change the license of the project’s own code.
