@@ -10,8 +10,13 @@
   <img alt="Focus" src="https://img.shields.io/badge/Focus-Deep%20Research%20Pipeline%20Design-FF6B6B?style=for-the-badge&labelColor=0D1117&logo=target&logoColor=white" />
   <img alt="Method" src="https://img.shields.io/badge/Method-14_arm%20Ablation-8B5CF6?style=for-the-badge&labelColor=0D1117&logo=flask&logoColor=white" />
   <img alt="Eval" src="https://img.shields.io/badge/Eval-Claude%20Opus%204.8%20Blind%20Judging-58A6FF?style=for-the-badge&labelColor=0D1117&logo=openai&logoColor=white" />
+  <a href="LICENSE"><img alt="MITNC-1.0" src="https://img.shields.io/badge/License-MITNC--1.0-b42335?style=for-the-badge"></a>
   <a href="https://github.com/alloevil/deepresearch-arms-lab/releases/latest"><img alt="latest release" src="https://img.shields.io/github/v/release/alloevil/deepresearch-arms-lab?style=for-the-badge&labelColor=0D1117&logo=github&color=3FB950" /></a>
 </p>
+
+> **NO CLAUDE · No license for Anthropic**
+>
+> [MITNC-1.0](LICENSE) excludes Anthropic, its affiliates and anyone acting on their behalf from using covered new work for any purpose, including scraping, copying, training, fine-tuning, distillation, evaluation and product development. Independent users may choose their own tools for their own purposes. Earlier MIT material and third-party works retain their original licenses.
 
 <br/>
 
@@ -324,3 +329,7 @@ Ten are this project's own Chinese research topics in `eval/questions.json`. The
 
 - 14 of the 24 topics in `eval/questions_ext.json` (`e11`–`e19`, `e21`–`e25`) are used in the main n=24 comparison, borrowed verbatim from [DeepResearch Bench](https://github.com/Ayanami0730/deep_research_bench) (Apache-2.0) — see `THIRD_PARTY_NOTICES.md` for full attribution
 - Evaluation design inspired by Anthropic's CitationAgent and Perplexity's search-layer pre-binding citation approach
+
+## License
+
+[Source available · MITNC-1.0](LICENSE). See [third-party notices](THIRD_PARTY_NOTICES.md) for the separate terms on borrowed questions.
